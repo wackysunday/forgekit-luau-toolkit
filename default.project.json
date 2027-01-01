@@ -1,0 +1,21 @@
+{
+  "name": "ForgeKit",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "ForgeKit": {"$path": "src/ReplicatedStorage/ForgeKit"}
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "ForgeKitServer": {"$path": "src/ServerScriptService/ForgeKitServer"}
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "ForgeKitClient": {"$path": "src/StarterPlayer/StarterPlayerScripts/ForgeKitClient.client.lua"}
+      }
+    }
+  }
+}
